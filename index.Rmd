@@ -91,6 +91,8 @@ Potential topics for the “state of the art” document for nature-based soluti
 - Project establishment: adaptive management, transition to operations  
 - Asset management: condition tracking, operations, maintenance, repair, rehabilitation, decommissioning, life cycle budgeting
 
+The traceable accounts were ultimately compiled into an ebook structure, which is available [here](https://skmckay.github.io/CUNY.NBS.2026.TraceableAccounts/).
+
 
 # **Course Schedule**
 
@@ -115,10 +117,10 @@ schedule[9,] <- c("Oct 27", "Analysis of NBS: Engineering performance", "Abera e
 schedule[10,] <- c("Nov 3", "Design: Alternatives analysis", "Hong Kong Nature-based Solutions Design Guidelines (2026)", "Visitor (Amy Bredes)", "[Week09](docs/2026-11-03_CUNY_NBS_Design.pdf)")
 schedule[11,] <- c("Nov 10", "Design: Performance-based design", "Ostrow and Cox (2026), Godsey et al. (2026)", "Visitors (Anna Hochhalter and Nicole Del Monaco)", "[Week10](docs/2026-11-10_CUNY_NBS_Design.pdf)")
 schedule[12,] <- c("Nov 17", "Design: Constructability and implementation", "Webb et al. (2019, Ch6 and Ch7)", "Draft projects due", "[Week11](docs/2026-11-17_CUNY_NBS_Implementation.pdf)")
-schedule[13,] <- c("Nov 24", "Performance Monitoring", "Wijsman et al. (2021), van Rees et al. (2022)", "Friendly review of class projects", "")
-schedule[14,] <- c("Dec 1", "Performance Monitoring", "Wolff et al. (2026), Spurgeon et al. (2026)", "Visitor (Loan Diep)", "")
-schedule[15,] <- c("Dec 8", "Life Cycle Management", "Natural Assets Initiative (2024)", "Final projects due", "")
-schedule[16,] <- c("Dec 15", "Course synthesis", "Collective class project report", "", "")
+schedule[13,] <- c("Nov 24", "Performance Monitoring", "Wijsman et al. (2021), van Rees et al. (2022)", "Friendly review of class projects", "[Week12](docs/2026-11-24_CUNY_NBS_Monitoring.pdf)")
+schedule[14,] <- c("Dec 1", "Performance Monitoring", "Wolff et al. (2026), Spurgeon et al. (2026)", "", "[Week13](docs/2026-12-01_CUNY_NBS_Monitoring.pdf)")
+schedule[15,] <- c("Dec 8", "Life Cycle Management", "Natural Assets Initiative (2024)", "Final projects due", "[Week14](docs/2026-12-08_CUNY_NBS_AssetManagement.pdf)")
+schedule[16,] <- c("Dec 15", "Course synthesis", "Collective class project report", "", "Week15")
 
 #Send output table rows into a single matrix
 rownames(schedule) <- NULL
