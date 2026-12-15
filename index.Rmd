@@ -120,7 +120,7 @@ schedule[12,] <- c("Nov 17", "Design: Constructability and implementation", "Web
 schedule[13,] <- c("Nov 24", "Performance Monitoring", "Wijsman et al. (2021), van Rees et al. (2022)", "Friendly review of class projects", "[Week12](docs/2026-11-24_CUNY_NBS_Monitoring.pdf)")
 schedule[14,] <- c("Dec 1", "Performance Monitoring", "Wolff et al. (2026), Spurgeon et al. (2026)", "", "[Week13](docs/2026-12-01_CUNY_NBS_Monitoring.pdf)")
 schedule[15,] <- c("Dec 8", "Life Cycle Management", "Natural Assets Initiative (2024)", "Final projects due", "[Week14](docs/2026-12-08_CUNY_NBS_AssetManagement.pdf)")
-schedule[16,] <- c("Dec 15", "Course synthesis", "Collective class project report", "", "Week15")
+schedule[16,] <- c("Dec 15", "Course synthesis", "Collective class project report", "", "[Week15](docs/2026-12-15_CUNY_NBS_Synthesis.pdf)")
 
 #Send output table rows into a single matrix
 rownames(schedule) <- NULL
